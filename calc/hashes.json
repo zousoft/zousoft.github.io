@@ -4,11 +4,11 @@
     "calc.mjs": "b2de33bc27e82d8b27926256ddd5d999555cee9b009735b787282896c5076f84",
     "edit.mjs": "63798485e8d06091a4c1358b2ba7c95d8f4fab72ce6cba55bb9153f02f9ab481",
     "favicon.ico": "a5b1f8a88d197886d6a4a6682b63720acc9254e5c173dd1976310b3d62aad560",
-    "i18n.mjs": "358e1036a0250c1cdcf4c9f62c3be572bde3e31d5844e4c2bfa712803c05785a",
+    "i18n.mjs": "74ea45a5bca755ee5a5b8db4aeb0a22ec01158437ad2d236e6f0aa4e57edd374",
     "icon.png": "08cad3c8136764919cd38844a8d8f3a657377d4e1edf8d74dab59ff2bba5177c",
-    "index.html": "36f6348d16e164a171bec517d133c9e93666bf73dfce37051d3cf19c641d65b2",
+    "index.html": "dcff439fe34bd6b7486ef1669596f69f0dc1a50ab36c98011a5acbc62d69eb33",
     "kdf-worker.mjs": "f777f915f60bf4777672b84b43bb6b6a4ab20c3f6d2938eb79fec52a9c158087",
-    "license.txt": "e0682aae1a53b4d8e1220139d0609c55186a6981ffcec60d1213f1157890852a",
+    "license.txt": "702738fe8de880e8bd1ec8ef115abbec74982891f34801435b0c782d260799c2",
     "manifest.json": "3e94614ce9e31c2a842a5d031effccf376bf32a1ec753f61beb7f29ff90e000b",
     "sw.js": "da3cf7016722a1c3351c9a345873153da0ca0bb22b11288679646d6351d65063",
     "vault.mjs": "37f83f1a91fa81bcb83531a275cd2d4d380d1ecb0daa82416548be845b9afd05",
@@ -29,5 +29,5 @@
     "vendor/sqljs/sql-wasm.js": "f1c84000dbc856c9d87f4f3aabc4d3654bd436165db4be3da13751db3a9c20d7",
     "vendor/sqljs/sql-wasm.wasm": "38c14f6e379210bc942bdc4ebca44e7bfdb4318ecc1c72ca666a28fdce96670a"
   },
-  "manifest": "ac5cb3d03f406eff59013a005a72dc9d4baf09a5cae00d4edfa9aeb035d301ed"
+  "manifest": "4c9beae0df54fae6a4e26f3b7c01000e552073746c92d0c1100c1f0c2f39c660"
 }
